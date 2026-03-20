@@ -3,123 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AZ PRONOS - Officiel</title>
+    <title>Cine-Flix BJ | Officiel</title>
     <style>
         body {
-            background-color: #141414;
-            color: white;
+            background-color: #050505;
+            color: #ffffff;
             font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
             margin: 0;
-            padding: 20px;
+            padding: 0;
         }
+
         header {
+            background-color: #000;
+            padding: 20px;
             text-align: center;
-            padding: 30px 0;
+            border-bottom: 4px solid #e50914;
+            position: sticky;
+            top: 0;
+            z-index: 100;
         }
-        h1 {
-            color: #E50914;
-            font-size: 2.5rem;
+
+        .logo {
+            color: #e50914;
+            font-size: 35px;
+            font-weight: 900;
             text-transform: uppercase;
-            letter-spacing: 4px;
-            margin: 0;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            letter-spacing: 2px;
         }
-        .subtitle {
-            color: #b3b3b3;
-            font-size: 0.9rem;
-            margin-top: 5px;
-        }
-        .container {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-            gap: 20px;
-            padding: 10px;
-        }
-        .card {
-            background-color: #1f1f1f;
-            border-radius: 12px;
-            padding: 25px;
+
+        .hero {
+            padding: 30px 20px;
             text-align: center;
-            transition: transform 0.3s, border 0.4s;
-            border: 1px solid #333;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1574267431629-994c82b5bbad?auto=format&fit=crop&q=80');
+            background-size: cover;
         }
-        .card:hover {
-            transform: translateY(-10px);
-            border: 1px solid #E50914;
+
+        .container {
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
         }
-        .cote {
-            font-size: 2rem;
-            font-weight: bold;
-            display: block;
-            margin-bottom: 5px;
-            color: #fff;
+
+        .grid-cotes {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
         }
-        .mise {
+
+        .card {
+            background: #181818;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #222;
+            transition: transform 0.2s;
+        }
+
+        .card:active {
+            transform: scale(0.95);
+            background: #222;
+        }
+
+        .coup-label {
+            font-size: 14px;
             color: #e5e5e5;
-            font-size: 1.2rem;
-            margin-bottom: 20px;
             display: block;
+            margin-bottom: 10px;
+        }
+
+        .prix-box {
+            font-size: 22px;
             font-weight: bold;
-            border-bottom: 1px solid #444;
-            padding-bottom: 10px;
+            color: #e50914;
+            margin-bottom: 15px;
+            display: block;
         }
-        .btn-group {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-        .btn-parier {
+
+        .btn-whatsapp {
+            background-color: #e50914;
             color: white;
             text-decoration: none;
-            padding: 12px;
-            border-radius: 8px;
-            font-size: 0.9rem;
-            font-weight: bold;
             display: block;
-            transition: opacity 0.2s;
+            padding: 12px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            text-transform: uppercase;
         }
-        .btn-parier:active {
-            opacity: 0.7;
+
+        footer {
+            margin-top: 50px;
+            padding: 40px 20px;
+            background: #111;
+            text-align: center;
+            border-top: 1px solid #333;
         }
-        .mtn { background-color: #ffcc00; color: #000; }
-        .celtis { background-color: #009639; }
+
+        .philosophy {
+            font-style: italic;
+            color: #888;
+            margin-bottom: 10px;
+            display: block;
+            font-size: 14px;
+        }
+
+        .copyright {
+            font-size: 12px;
+            color: #555;
+            margin-top: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .grid-cotes { grid-template-columns: repeat(4, 1fr); }
+        }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>AZ PRONOS</h1>
-        <div class="subtitle">Vos meilleures cotes au Bénin</div>
+        <div class="logo">Cine-Flix BJ</div>
     </header>
 
-    <div class="container">
-        <div class="card">
-            <span class="cote">Cote 1.0</span>
-            <span class="mise">Mise: 50 FCFA</span>
-            <div class="btn-group">
-                <a href="https://wa.me/2290151249201?text=Salut+AZ+PRONOS+Je+parier+50F+sur+la+cote+1.0+via+MTN" class="btn-parier mtn">PAYER PAR MTN</a>
-                <a href="https://wa.me/2290192045713?text=Salut+AZ+PRONOS+Je+parier+50F+sur+la+cote+1.0+via+Celtis" class="btn-parier celtis">PAYER PAR CELTIS</a>
-            </div>
-        </div>
-
-        <div class="card">
-            <span class="cote">Cote 2.0</span>
-            <span class="mise">Mise: 100 FCFA</span>
-            <div class="btn-group">
-                <a href="https://wa.me/2290151249201?text=Salut+AZ+PRONOS+Je+parier+100F+sur+la+cote+2.0+via+MTN" class="btn-parier mtn">PAYER PAR MTN</a>
-                <a href="https://wa.me/2290192045713?text=Salut+AZ+PRONOS+Je+parier+100F+sur+la+cote+2.0+via+Celtis" class="btn-parier celtis">PAYER PAR CELTIS</a>
-            </div>
-        </div>
-
-        <div class="card">
-            <span class="cote">Cote 3.0</span>
-            <span class="mise">Mise: 300 FCFA</span>
-            <div class="btn-group">
-                <a href="https://wa.me/2290151249201?text=Salut+AZ+PRONOS+Je+parier+300F+sur+la+cote+3.0+via+MTN" class="btn-parier mtn">PAYER PAR MTN</a>
-                <a href="https://wa.me/2290192045713?text=Salut+AZ+PRONOS+Je+parier+300F+sur+la+cote+3.0+via+Celtis" class="btn-parier celtis">PAYER PAR CELTIS</a>
-            </div>
-        </div>
+    <div class="hero">
+        <h2 style="margin:0;">Système de Cotes Automatisé</h2>
+        <p>Ne courez pas après l'argent, laissez la stratégie travailler.</p>
     </div>
+
+    <div class="container">
+        <div id="main-grid" class="grid-cotes">
+            </div>
+    </div>
+
+    <footer>
+        <span class="philosophy">"Don't rush life or it will push back."</span>
+        <span class="philosophy">"Never chase money blindly."</span>
+        <span class="philosophy">"On ne s'amuse pas avec les testicules d'un lion qui dort."</span>
+        <div class="copyright">© 2026 Cine-Flix BJ. Design by Digital Holding.</div>
+    </footer>
+
+    <script>
+        // --- CONFIGURATION ---
+        const VOTRE_NUMERO = "229XXXXXXXX"; // REMPLACER ICI
+        const grille = document.getElementById('main-grid');
+
+        // --- GÉNÉRATION DES 100 PALIERS ---
+        for (let i = 1; i <= 100; i++) {
+            let montant = i * 100; // Augmentation de 100F par palier
+            let texteWhatsApp = encodeURIComponent(`Bonjour Cine-Flix BJ, je souhaite valider le COUP ${i} pour un montant de ${montant} FCFA.`);
+            let lien = `https://wa.me/${VOTRE_NUMERO}?text=${texteWhatsApp}`;
+
+            const div = document.createElement('div');
+            div.className = 'card';
+            div.innerHTML = `
+                <span class="coup-label">COUP N°${i}</span>
+                <span class="prix-box">${montant} <small style="font-size:10px;">FCFA</small></span>
+                <a href="${lien}" class="btn-whatsapp">Valider</a>
+            `;
+            grille.appendChild(div);
+        }
+    </script>
 
 </body>
 </html>
+
