@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AZ PRONOS - Officiel</title>
+    <style>
+        body {
+            background-color: #141414;
+            color: white;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 30px 0;
+        }
+        h1 {
+            color: #E50914;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .subtitle {
+            color: #b3b3b3;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 10px;
+        }
+        .card {
+            background-color: #1f1f1f;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.3s, border 0.4s;
+            border: 1px solid #333;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            border: 1px solid #E50914;
+        }
+        .cote {
+            font-size: 2rem;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+            color: #fff;
+        }
+        .mise {
+            color: #e5e5e5;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            display: block;
+            font-weight: bold;
+            border-bottom: 1px solid #444;
+            padding-bottom: 10px;
+        }
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .btn-parier {
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            display: block;
+            transition: opacity 0.2s;
+        }
+        .btn-parier:active {
+            opacity: 0.7;
+        }
+        .mtn { background-color: #ffcc00; color: #000; }
+        .celtis { background-color: #009639; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AZ PRONOS</h1>
+        <div class="subtitle">Vos meilleures cotes au Bénin</div>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <span class="cote">Cote 1.0</span>
+            <span class="mise">Mise: 50 FCFA</span>
+            <div class="btn-group">
+                <a href="https://wa.me/2290151249201?text=Salut+AZ+PRONOS+Je+parier+50F+sur+la+cote+1.0+via+MTN" class="btn-parier mtn">PAYER PAR MTN</a>
+                <a href="https://wa.me/2290192045713?text=Salut+AZ+PRONOS+Je+parier+50F+sur+la+cote+1.0+via+Celtis" class="btn-parier celtis">PAYER PAR CELTIS</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="cote">Cote 2.0</span>
+            <span class="mise">Mise: 100 FCFA</span>
+            <div class="btn-group">
+                <a href="https://wa.me/2290151249201?text=Salut+AZ+PRONOS+Je+parier+100F+sur+la+cote+2.0+via+MTN" class="btn-parier mtn">PAYER PAR MTN</a>
+                <a href="https://wa.me/2290192045713?text=Salut+AZ+PRONOS+Je+parier+100F+sur+la+cote+2.0+via+Celtis" class="btn-parier celtis">PAYER PAR CELTIS</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="cote">Cote 3.0</span>
+            <span class="mise">Mise: 300 FCFA</span>
+            <div class="btn-group">
+                <a href="https://wa.me/2290151249201?text=Salut+AZ+PRONOS+Je+parier+300F+sur+la+cote+3.0+via+MTN" class="btn-parier mtn">PAYER PAR MTN</a>
+                <a href="https://wa.me/2290192045713?text=Salut+AZ+PRONOS+Je+parier+300F+sur+la+cote+3.0+via+Celtis" class="btn-parier celtis">PAYER PAR CELTIS</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
