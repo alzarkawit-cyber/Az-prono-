@@ -3,39 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AZ PRONOS | Expertise & Garantie</title>
+    <title>AZ PRONO | Expertise & Garantie</title>
     <style>
-        body { background-color: #000; color: #fff; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0; padding: 10px; }
-        header { text-align: center; border-bottom: 4px solid #ffcc00; padding: 25px 0; margin-bottom: 20px; }
-        .logo { color: #ffcc00; font-size: 35px; font-weight: 900; text-transform: uppercase; letter-spacing: 2px; }
+        /* FOND NOIR STYLE PREMIUM */
+        body { 
+            background-color: #000; 
+            color: #fff; 
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+            margin: 0; 
+            padding: 10px; 
+        }
         
-        .promo-garantie { background: #111; border: 2px solid #25d366; border-radius: 12px; padding: 20px; text-align: center; margin-bottom: 30px; }
-        .promo-garantie h2 { color: #25d366; font-size: 20px; margin: 0 0 10px 0; text-transform: uppercase; }
+        header { 
+            text-align: center; 
+            border-bottom: 3px solid #d4af37; /* Couleur dorée */
+            padding: 20px 0; 
+            margin-bottom: 20px; 
+            background: linear-gradient(to bottom, #050505, #000);
+        }
+
+        .logo-img {
+            max-width: 180px; /* Taille du logo */
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 10px;
+        }
+
+        .promo-garantie { 
+            background: #0a0a0a; 
+            border: 2px solid #25d366; 
+            border-radius: 12px; 
+            padding: 20px; 
+            text-align: center; 
+            margin-bottom: 30px; 
+        }
+        
+        .promo-garantie h2 { color: #25d366; font-size: 18px; margin: 0 0 10px 0; text-transform: uppercase; }
         .promo-garantie p { font-size: 14px; margin: 0; color: #f0f0f0; }
 
         .table-container { overflow-x: auto; border-radius: 10px; }
-        table { width: 100%; border-collapse: collapse; background: #141414; }
-        th { background: #ffcc00; color: #000; padding: 15px; text-align: center; font-size: 13px; text-transform: uppercase; }
+        table { width: 100%; border-collapse: collapse; background: #111; }
+        
+        th { 
+            background: #d4af37; /* Doré comme le logo */
+            color: #000; 
+            padding: 15px; 
+            font-size: 12px; 
+            text-transform: uppercase; 
+        }
+
         td { border-bottom: 1px solid #222; padding: 15px; text-align: center; font-size: 15px; }
 
-        .cote-txt { color: #ffcc00; font-weight: bold; font-size: 20px; }
+        .cote-txt { color: #d4af37; font-weight: bold; font-size: 20px; }
         .prix-txt { font-weight: bold; color: #fff; font-size: 18px; }
-        .garantie-badge { color: #25d366; font-size: 11px; font-weight: bold; display: block; margin-top: 5px; }
+        .garantie-tag { color: #25d366; font-size: 11px; font-weight: bold; display: block; margin-top: 5px; }
 
         .btn-group { display: flex; flex-direction: column; gap: 6px; }
-        .btn-pay { text-decoration: none; padding: 10px; border-radius: 5px; font-weight: bold; font-size: 11px; color: #fff; text-align: center; text-transform: uppercase; }
+        .btn-pay { 
+            text-decoration: none; 
+            padding: 10px; 
+            border-radius: 5px; 
+            font-weight: bold; 
+            font-size: 11px; 
+            color: #fff; 
+            text-align: center; 
+            text-transform: uppercase; 
+        }
         .btn-mtn { background: #ffcc00; color: #000; }
         .btn-celtis { background: #0066cc; }
 
-        footer { text-align: center; padding: 50px 20px; color: #666; background: #050505; margin-top: 40px; border-top: 1px solid #222; }
-        .wisdom { display: block; margin-bottom: 12px; font-style: italic; color: #bbb; font-size: 14px; }
+        footer { 
+            text-align: center; 
+            padding: 40px 20px; 
+            color: #666; 
+            background: #050505; 
+            margin-top: 40px; 
+            border-top: 1px solid #333; 
+        }
+        .wisdom { display: block; margin-bottom: 10px; font-style: italic; color: #999; font-size: 14px; }
     </style>
 </head>
 <body>
 
 <header>
-    <div class="logo">AZ PRONOS</div>
-    <p style="font-size: 13px; color: #888; margin-top: 8px;">"Don't rush life or it will push back."</p>
+    <img src="logo.jpg" alt="AZ PRONO Logo" class="logo-img">
+    <p style="font-size: 13px; color: #d4af37; margin-top: 10px; font-weight: bold;">"Don't rush life or it will push back."</p>
 </header>
 
 <div class="container" style="max-width: 800px; margin: auto;">
@@ -49,9 +102,9 @@
             <thead>
                 <tr>
                     <th>COUP</th>
-                    <th>CÔTE PROPOSÉE</th>
+                    <th>CÔTE</th>
                     <th>FRAIS D'ACCÈS</th>
-                    <th>PAIEMENT VIA</th>
+                    <th>PAIEMENT</th>
                 </tr>
             </thead>
             <tbody id="corps-tableau">
@@ -66,7 +119,7 @@
     <br>
     <strong>SUPPORT OFFICIEL :</strong><br>
     MTN : 01 51 24 92 01 | CELTIS : 01 92 04 57 13<br><br>
-    © 2026 AZ PRONOS
+    © 2026 AZ PRONO
 </footer>
 
 <script>
@@ -75,11 +128,7 @@
     const NUM_CELTIS = "2290192045713";
 
     for (let i = 1; i <= 100; i++) {
-        // La côte monte de 0.50 à chaque fois (1.50, 2.00, 2.50...)
         let coteFinale = (1.50 + ((i - 1) * 0.50)).toFixed(2);
-        
-        // Le prix est basé sur la côte (1.50 = 50F, 2.00 = 100F, etc.)
-        // Calcul : (Côte - 1) * 100
         let prixAcces = Math.floor((parseFloat(coteFinale) - 1) * 100);
 
         let row = `
@@ -88,11 +137,11 @@
                 <td><span class="cote-txt">${coteFinale}</span></td>
                 <td>
                     <span class="prix-txt">${prixAcces} F</span>
-                    <span class="garantie-badge">CERTIFIÉ</span>
+                    <span class="garantie-tag">100% GARANTI</span>
                 </td>
                 <td class="btn-group">
-                    <a href="https://wa.me/${NUM_MTN}?text=Achat%20Coupon%20N${i}%20(Cote%20${coteFinale}%20-%20Prix%20${prixAcces}F)%20MTN" class="btn-pay btn-mtn">PAYER MTN</a>
-                    <a href="https://wa.me/${NUM_CELTIS}?text=Achat%20Coupon%20N${i}%20(Cote%20${coteFinale}%20-%20Prix%20${prixAcces}F)%20CELTIS" class="btn-pay btn-celtis">PAYER CELTIS</a>
+                    <a href="https://wa.me/${NUM_MTN}?text=Bonjour%20AZ%20PRONO,%20je%20veux%20le%20COUP%20N${i}%20(Cote%20${coteFinale})" class="btn-pay btn-mtn">PAYER MTN</a>
+                    <a href="https://wa.me/${NUM_CELTIS}?text=Bonjour%20AZ%20PRONO,%20je%20veux%20le%20COUP%20N${i}%20(Cote%20${coteFinale})" class="btn-pay btn-celtis">PAYER CELTIS</a>
                 </td>
             </tr>
         `;
@@ -102,6 +151,7 @@
 
 </body>
 </html>
+
 
 
 
