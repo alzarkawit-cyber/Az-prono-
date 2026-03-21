@@ -3,166 +3,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cine-Flix BJ | Officiel</title>
+    <title>AZ PRONOS | Expertise & Garantie</title>
     <style>
-        body {
-            background-color: #050505;
-            color: #ffffff;
-            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            margin: 0;
-            padding: 0;
+        /* FOND NOIR STYLE NETFLIX */
+        body { 
+            background-color: #000000; 
+            color: #ffffff; 
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+            margin: 0; 
+            padding: 10px; 
         }
 
-        header {
-            background-color: #000;
-            padding: 20px;
-            text-align: center;
-            border-bottom: 4px solid #e50914;
-            position: sticky;
-            top: 0;
-            z-index: 100;
+        header { 
+            text-align: center; 
+            border-bottom: 4px solid #ffcc00; 
+            padding: 25px 0; 
+            margin-bottom: 20px; 
         }
 
-        .logo {
-            color: #e50914;
-            font-size: 35px;
-            font-weight: 900;
-            text-transform: uppercase;
+        .logo { 
+            color: #ffcc00; 
+            font-size: 35px; 
+            font-weight: 900; 
+            text-transform: uppercase; 
             letter-spacing: 2px;
         }
 
-        .hero {
-            padding: 30px 20px;
-            text-align: center;
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1574267431629-994c82b5bbad?auto=format&fit=crop&q=80');
-            background-size: cover;
+        /* BLOC GARANTIE POUR LES DÉBUTANTS */
+        .promo-garantie { 
+            background: #111; 
+            border: 2px solid #25d366; 
+            border-radius: 12px; 
+            padding: 20px; 
+            text-align: center; 
+            margin-bottom: 30px; 
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.2);
         }
 
-        .container {
-            padding: 20px;
-            max-width: 1200px;
-            margin: auto;
-        }
-
-        .grid-cotes {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 15px;
-        }
-
-        .card {
-            background: #181818;
-            border-radius: 8px;
-            padding: 20px;
-            text-align: center;
-            border: 1px solid #222;
-            transition: transform 0.2s;
-        }
-
-        .card:active {
-            transform: scale(0.95);
-            background: #222;
-        }
-
-        .coup-label {
-            font-size: 14px;
-            color: #e5e5e5;
-            display: block;
-            margin-bottom: 10px;
-        }
-
-        .prix-box {
-            font-size: 22px;
-            font-weight: bold;
-            color: #e50914;
-            margin-bottom: 15px;
-            display: block;
-        }
-
-        .btn-whatsapp {
-            background-color: #e50914;
-            color: white;
-            text-decoration: none;
-            display: block;
-            padding: 12px;
-            border-radius: 5px;
-            font-weight: bold;
-            font-size: 14px;
+        .promo-garantie h2 { 
+            color: #25d366; 
+            font-size: 20px; 
+            margin: 0 0 10px 0; 
             text-transform: uppercase;
         }
 
-        footer {
-            margin-top: 50px;
-            padding: 40px 20px;
-            background: #111;
-            text-align: center;
-            border-top: 1px solid #333;
+        .promo-garantie p { 
+            font-size: 14px; 
+            margin: 0; 
+            color: #f0f0f0; 
+            line-height: 1.4;
         }
 
-        .philosophy {
-            font-style: italic;
-            color: #888;
-            margin-bottom: 10px;
-            display: block;
-            font-size: 14px;
+        /* TABLEAU DES COUPONS */
+        .table-container { overflow-x: auto; border-radius: 10px; }
+        
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            background: #141414; /* Gris très foncé comme l'interface Netflix */
         }
 
-        .copyright {
-            font-size: 12px;
-            color: #555;
-            margin-top: 20px;
+        th { 
+            background: #ffcc00; 
+            color: #000; 
+            padding: 15px; 
+            font-size: 13px; 
+            text-transform: uppercase; 
         }
 
-        @media (min-width: 768px) {
-            .grid-cotes { grid-template-columns: repeat(4, 1fr); }
+        td { 
+            border-bottom: 1px solid #222; 
+            padding: 15px; 
+            text-align: center; 
+            font-size: 15px; 
         }
+
+        .cote-txt { color: #ffcc00; font-weight: bold; font-size: 18px; }
+        .prix-txt { font-weight: bold; color: #fff; font-size: 16px; }
+        .garantie-badge { color: #25d366; font-size: 11px; font-weight: bold; display: block; margin-top: 5px; }
+
+        /* BOUTONS DE PAIEMENT */
+        .btn-group { display: flex; flex-direction: column; gap: 6px; }
+        
+        .btn-pay { 
+            text-decoration: none; 
+            padding: 10px; 
+            border-radius: 5px; 
+            font-weight: bold; 
+            font-size: 11px; 
+            color: #fff; 
+            text-align: center; 
+            text-transform: uppercase;
+        }
+
+        .btn-mtn { background: #ffcc00; color: #000; }
+        .btn-celtis { background: #0066cc; }
+
+        /* FOOTER AVEC VOS CONSEILS */
+        footer { 
+            text-align: center; 
+            padding: 50px 20px; 
+            color: #666; 
+            font-size: 14px; 
+            background: #050505;
+            margin-top: 40px;
+            border-top: 1px solid #222;
+        }
+
+        .wisdom { display: block; margin-bottom: 12px; font-style: italic; color: #bbb; }
     </style>
 </head>
 <body>
 
-    <header>
-        <div class="logo">Cine-Flix BJ</div>
-    </header>
+<header>
+    <div class="logo">AZ PRONOS</div>
+    <p style="font-size: 13px; color: #888; margin-top: 8px;">"Don't rush life or it will push back."</p>
+</header>
 
-    <div class="hero">
-        <h2 style="margin:0;">Système de Cotes Automatisé</h2>
-        <p>Ne courez pas après l'argent, laissez la stratégie travailler.</p>
+<div class="container" style="max-width: 800px; margin: auto;">
+    
+    <div class="promo-garantie">
+        <h2>REMBOURSEMENT GARANTI</h2>
+        <p>Si le coupon n'est pas validé, vos frais d'accès vous sont intégralement remboursés immédiatement.</p>
     </div>
 
-    <div class="container">
-        <div id="main-grid" class="grid-cotes">
-            </div>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>N°</th>
+                    <th>CÔTE</th>
+                    <th>FRAIS (F)</th>
+                    <th>PAIEMENT</th>
+                </tr>
+            </thead>
+            <tbody id="corps-tableau">
+                </tbody>
+        </table>
     </div>
+</div>
 
-    <footer>
-        <span class="philosophy">"Don't rush life or it will push back."</span>
-        <span class="philosophy">"Never chase money blindly."</span>
-        <span class="philosophy">"On ne s'amuse pas avec les testicules d'un lion qui dort."</span>
-        <div class="copyright">© 2026 Cine-Flix BJ. Design by Digital Holding.</div>
-    </footer>
+<footer>
+    <span class="wisdom">"Never chase money blindly."</span>
+    <span class="wisdom">"On ne s'amuse pas avec les testicules d'un lion qui dort."</span>
+    <br>
+    <strong>CONTACTS OFFICIELS :</strong><br>
+    MTN : 01 51 24 92 01 | CELTIS : 01 92 04 57 13<br><br>
+    © 2026 AZ PRONOS
+</footer>
 
-    <script>
-        // --- CONFIGURATION ---
-        const VOTRE_NUMERO = "229XXXXXXXX"; // REMPLACER ICI
-        const grille = document.getElementById('main-grid');
+<script>
+    const table = document.getElementById('corps-tableau');
+    const NUM_MTN = "2290151249201";
+    const NUM_CELTIS = "2290192045713";
 
-        // --- GÉNÉRATION DES 100 PALIERS ---
-        for (let i = 1; i <= 100; i++) {
-            let montant = i * 100; // Augmentation de 100F par palier
-            let texteWhatsApp = encodeURIComponent(`Bonjour Cine-Flix BJ, je souhaite valider le COUP ${i} pour un montant de ${montant} FCFA.`);
-            let lien = `https://wa.me/${VOTRE_NUMERO}?text=${texteWhatsApp}`;
+    for (let i = 1; i <= 100; i++) {
+        let prix = i * 100; 
+        // Côte qui progresse de 1 à 5
+        let coteCalcul = (1 + (i * 0.041)).toFixed(2);
+        let coteFinale = (coteCalcul > 5.00) ? "5.00" : coteCalcul;
 
-            const div = document.createElement('div');
-            div.className = 'card';
-            div.innerHTML = `
-                <span class="coup-label">COUP N°${i}</span>
-                <span class="prix-box">${montant} <small style="font-size:10px;">FCFA</small></span>
-                <a href="${lien}" class="btn-whatsapp">Valider</a>
-            `;
-            grille.appendChild(div);
-        }
-    </script>
+        let row = `
+            <tr>
+                <td><strong>${i}</strong></td>
+                <td><span class="cote-txt">${coteFinale}</span></td>
+                <td>
+                    <span class="prix-txt">${prix.toLocaleString()} F</span>
+                    <span class="garantie-badge">100% GARANTI</span>
+                </td>
+                <td class="btn-group">
+                    <a href="https://wa.me/${NUM_MTN}?text=Achat%20Coupon%20N${i}%20MTN" class="btn-pay btn-mtn">PAYER MTN</a>
+                    <a href="https://wa.me/${NUM_CELTIS}?text=Achat%20Coupon%20N${i}%20CELTIS" class="btn-pay btn-celtis">PAYER CELTIS</a>
+                </td>
+            </tr>
+        `;
+        table.innerHTML += row;
+    }
+</script>
 
 </body>
 </html>
+
 
